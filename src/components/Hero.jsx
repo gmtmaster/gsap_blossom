@@ -45,7 +45,7 @@ function Hero(props) {
             .to('.right-leaf', {y: 200}, 0)
             .to('.left-leaf', {y: -200}, 0)
 
-        const startValue = isMobile ? 'top 50%' : 'bottom 90%';
+        const startValue = isMobile ? 'top 50%' : 'center 60%';
         const endValue = isMobile ? '120% top' : 'bottom 10%';
 
         const tl = gsap.timeline({
@@ -126,9 +126,12 @@ function Hero(props) {
                 </div>
             </div>
 
+
+
         </section>
 
-            <div className="video absolute inset-0">
+
+            <div className="video absolute inset-0 ">
                 <video  ref={videoRef}
                         src="/videos/output_tree.mp4"
                         muted
@@ -144,10 +147,6 @@ function Hero(props) {
                 </h2>
             </div>
 
-            {/* Canvas or final section where it should settle */}
-            <section id="canvas" className="h-screen bg-white flex items-center justify-center">
-                <h3 className="text-4xl font-semibold text-black">Welcome to the Canvas</h3>
-            </section>
         </>
     );
 }
